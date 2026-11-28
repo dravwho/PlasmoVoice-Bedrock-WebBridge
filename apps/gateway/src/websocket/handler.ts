@@ -7,7 +7,7 @@ import {
   GatewayToBrowserMessage,
   GatewayToFabricMessage,
   PlayerState,
-} from "../../../../packages/protocol/src/messages.js";
+} from "../messages.js";
 import { authService } from "../auth/AuthService.js";
 import { sessionManager, ClientSession } from "../sessions/SessionManager.js";
 import { playerManager } from "../players/PlayerManager.js";

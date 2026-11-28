@@ -1,5 +1,5 @@
 import { WebSocket } from "ws";
-import { PlayerIdentity, Platform } from "../../../../packages/protocol/src/messages.js";
+import { PlayerIdentity, Platform } from "../messages.js";
 import { logger } from "../config/logger.js";
 
 export type ClientType = "fabric_connector" | "browser";

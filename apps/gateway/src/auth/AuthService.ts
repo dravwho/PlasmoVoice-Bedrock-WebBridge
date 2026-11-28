@@ -2,7 +2,7 @@ import jwt from "jsonwebtoken";
 import { randomBytes, timingSafeEqual } from "crypto";
 import { config } from "../config/index.js";
 import { logger } from "../config/logger.js";
-import { LinkingCode, PlayerIdentity, Platform } from "../../../../packages/protocol/src/messages.js";
+import { LinkingCode, PlayerIdentity, Platform } from "../messages.js";
 
 interface SessionPayload {
   uuid: string;

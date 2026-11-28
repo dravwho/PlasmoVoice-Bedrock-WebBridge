@@ -1,4 +1,4 @@
-import { PlayerState, Platform, Vec3 } from "../../../../packages/protocol/src/messages.js";
+import { PlayerState, Platform, Vec3 } from "../messages.js";
 import { logger } from "../config/logger.js";
 
 /**

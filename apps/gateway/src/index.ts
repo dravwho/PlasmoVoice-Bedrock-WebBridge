@@ -13,6 +13,7 @@ const app = express();
 app.use(helmet({ contentSecurityPolicy: false }));
 app.use(cors({ origin: true }));
 app.use(express.json({ limit: "32kb" }));
+app.use(express.static(new URL("../../web/public", import.meta.url).pathname));
 
 app.get("/health", (_req, res) => {
   res.json({
